@@ -1,13 +1,13 @@
 {
-    "updated_at": "2026-12-12 06:14",
+    "updated_at": "2026-12-12 20:10",
     "strengths": {
         "NZD": 100,
         "AUD": 70,
         "EUR": 50,
         "CHF": 40,
         "CAD": 30,
+        "GBP": 30,
         "JPY": 30,
-        "GBP": 20,
         "USD": 10
     }
 }
